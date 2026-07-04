@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" font-family="Gill Sans, Lato, sans-serif" font-size="10">
+  <rect width="400" height="220" fill="#fffff8"/>
+  <g stroke="#111" stroke-width="1" fill="none">
+    <line x1="40" y1="180" x2="370" y2="180"/>
+    <line x1="40" y1="180" x2="40" y2="20"/>
+  </g>
+  <g fill="#111">
+    <text x="36" y="184" text-anchor="end">0</text>
+    <text x="36" y="104" text-anchor="end">50</text>
+    <text x="36" y="24" text-anchor="end">100</text>
+    <text x="40" y="196" text-anchor="middle">2020</text>
+    <text x="205" y="196" text-anchor="middle">2023</text>
+    <text x="370" y="196" text-anchor="middle">2026</text>
+  </g>
+  <polyline points="40,170 95,150 150,155 205,110 260,95 315,60 370,45" fill="none" stroke="#a00000" stroke-width="1.5"/>
+  <polyline points="40,175 95,168 150,148 205,140 260,125 315,122 370,100" fill="none" stroke="#111" stroke-width="1.5"/>
+  <g fill="#111">
+    <text x="374" y="48">series A</text>
+    <text x="374" y="103">series B</text>
+  </g>
+</svg>

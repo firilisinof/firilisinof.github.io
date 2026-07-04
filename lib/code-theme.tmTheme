@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+Syntax highlighting palette for code blocks. Typst inlines these colors
+as fixed style attributes, so one palette must work on both tufte.css
+backgrounds (light #fffff8, dark #151515). Every color below has a WCAG
+contrast of about 4.26:1 on both, the best a single color can do; the
+luminance sweet spot is ~0.18. Unscoped code text has no color here and
+inherits the page color.
+-->
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Dual Background</string>
+	<key>settings</key>
+	<array>
+		<dict>
+			<key>settings</key>
+			<dict/>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>comment</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#7a7a7a</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>string</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#158e1f</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>keyword, storage, punctuation.definition.keyword</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#e23947</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>entity.name.function, support.function, variable.function, variable.other, entity.name</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#5079c9</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>support.macro, support.type, entity.name.type, support.class</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#20859e</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>meta.interpolation, constant.character.escape, variable.interpolation</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#cc4795</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>constant.numeric, constant.language, constant.other</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#a27100</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
